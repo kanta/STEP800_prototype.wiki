@@ -208,6 +208,7 @@ HOMEスイッチ端子に入力があった際に即時停止するかどうか(
 | ... | ... |
 | 14 | 5.625A |
 | 15 | 6A |
+
 下記の```/getOverCurrentThreshold```と同じ返答があり、実際の設定値を確認できます。
 
 ## ```/getOverCurrentThreshold (int)motorID```
@@ -246,6 +247,7 @@ HOMEスイッチ端子に入力があった際に即時停止するかどうか(
 | ... | ... |
 | 126 | 3.969A |
 | 127 | 4A |
+
 下記の```/getStallThreshold```と同じ返答があり、実際の設定値を確認できます。
 
 ## ```/getStallThreshold (int)motorID```
