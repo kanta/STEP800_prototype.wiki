@@ -25,7 +25,7 @@
   * [[設定・ユーティリティ]]
   * [[アラーム]]
   * [[スピードプロファイル]]
-  * [[KVAL[jp]]]
+  * [KVAL[jp]](https://github.com/kanta/STEP800_prototype/wiki/KVAL%5Bjp%5D)
   * [[原点復帰]]
   * [[座標]]
   * [[モータ制御]]
