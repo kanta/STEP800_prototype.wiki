@@ -17,7 +17,7 @@
 * Hardware
 
 ## 日本語
-* [home](https://github.com/kanta/STEP800_prototype/wiki/Home_jp)
+* [ホーム]
 * チュートリアル
 * [[接続と設定]]
 * 機能解説
