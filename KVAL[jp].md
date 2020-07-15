@@ -1,5 +1,5 @@
-## ```/setKVAL (int)motorID (int)holdKVAL (int)runKVAL (int)accKVAL (int)setDecKVAL```
-- motorID: 1-8, 255
+## ```/setKval (int)motorID (int)holdKVAL (int)runKVAL (int)accKVAL (int)setDecKVAL```
+- motorID: 1-4, 255
 - holdKVAL: 0-255
 - runKVAL: 0-255
 - accKVAL: 0-255
@@ -9,8 +9,8 @@
 
 KVAL4種をまとめて設定します。
 
-## ```/getKVAL (int)motorID```
-- motorID: 1-8, 255
+## ```/getKval (int)motorID```
+- motorID: 1-4, 255
 
 タイミング：常時
 
@@ -20,31 +20,31 @@ KVAL4種をまとめて取得します。
 /kval (int)motorID (int)holdKVAL (int)runKVAL (int)accKVAL (int)setDecKVAL
 ```
 ## ```/setHoldKVAL (int)motorID (int)holdKVAL```
-- motorID: 1-8, 255
+- motorID: 1-4, 255
 - holdKVAL: 0-255
 
 タイミング：常時
 
 停止時のKVALのみを設定します。
 
-## ```/setRunKVAL (int)motorID (int)runKVAL```
-- motorID: 1-8, 255
+## ```/setRunKval (int)motorID (int)runKVAL```
+- motorID: 1-4, 255
 - setRunKVAL: 0-255
 
 タイミング：常時
 
 一定速運転時のKVALのみを設定します。
 
-## ```/setAccKVAL (int)motorID (int)accKVAL```
-- motorID: 1-8, 255
+## ```/setAccKval (int)motorID (int)accKVAL```
+- motorID: 1-4, 255
 - accKVAL: 0-255
 
 タイミング：常時
 
 加速時のKVALのみを設定します。
 
-## ```/setDecKVAL (int)motorID (int)decKVAL```
-- motorID: 1-8, 255
+## ```/setDecKval (int)motorID (int)decKVAL```
+- motorID: 1-4, 255
 - decKVAL: 0-255
 
 タイミング：常時
