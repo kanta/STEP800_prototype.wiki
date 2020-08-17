@@ -1,6 +1,6 @@
 ## English
 * [[home]]
-* Tutorial
+* [[Tutorial]]
 * Settings
 * Functions
 * OSC command reference
@@ -18,7 +18,7 @@
 
 ## 日本語
 * [[ホーム]]
-* チュートリアル
+* [[チュートリアル]]
 * [[接続と設定]]
 * 機能解説
 * [[OSCコマンドリファレンス]]
